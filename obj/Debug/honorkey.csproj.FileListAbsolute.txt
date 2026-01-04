@@ -1,0 +1,10 @@
+C:\Users\andres\Desktop\honorkey\obj\Debug\honorkey.csproj.AssemblyReference.cache
+C:\Users\andres\Desktop\honorkey\obj\Debug\honorkey.Properties.Resources.resources
+C:\Users\andres\Desktop\honorkey\obj\Debug\honorkey.csproj.GenerateResource.cache
+C:\Users\andres\Desktop\honorkey\obj\Debug\honorkey.csproj.CoreCompileInputs.cache
+C:\Users\andres\Desktop\honorkey\obj\Debug\MiPrograma.FormPrincipal.resources
+C:\Users\andres\Desktop\honorkey\bin\Debug\Honor FRP Key.exe.config
+C:\Users\andres\Desktop\honorkey\bin\Debug\Honor FRP Key.exe
+C:\Users\andres\Desktop\honorkey\bin\Debug\Honor FRP Key.pdb
+C:\Users\andres\Desktop\honorkey\obj\Debug\Honor FRP Key.exe
+C:\Users\andres\Desktop\honorkey\obj\Debug\Honor FRP Key.pdb
